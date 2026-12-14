@@ -5,7 +5,8 @@
 > 데모는 가상 참여자 데이터(P01~P08)만 사용한다. 대표 테스트 도서: 멜 로빈스 『렛뎀 이론』.
 > 이 프로젝트는 개인 학습·포트폴리오 프로젝트이며 트레바리 공식 서비스가 아니다.
 
-- 배포 URL: _(배포 후 기입)_
+- GitHub: https://github.com/k-im-rose/bookclub-agent
+- 배포 URL: https://gxqdbagolw6ajg2eptqkun.streamlit.app/ (접속 코드 필요. 오늘 무료 한도 소진 시 AI 실행은 제한됨, 아래 "무료 API 한도 안내" 참고)
 - 문서: [PRD](bookclub-PRD.md) · [오늘 MVP 계획](docs/02_MVP_계획.md) · [장기 기술 설계](docs/01_기술설계안.md) · [평가 결과](evaluation/results.md)
 
 ## 핵심 워크플로

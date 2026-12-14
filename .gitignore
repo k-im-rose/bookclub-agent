@@ -1,0 +1,17 @@
+# 공개 금지: 참고 발제문 원본, 실제 데이터, 비밀값
+발제문 예시/
+*.pdf
+!docs/samples/sample_operator_virtual_data.pdf
+!docs/samples/sample_participant_virtual_data.pdf
+.env
+.env.*
+.streamlit/secrets.toml
+data/app.db
+data/artifacts/
+data/private/
+evaluation/eval.db
+evaluation/artifacts/
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store

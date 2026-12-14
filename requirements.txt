@@ -1,0 +1,9 @@
+streamlit>=1.40
+google-genai>=3.9
+anthropic>=2.20   # 추후 Claude 전환용(PROVIDER=anthropic)
+httpx
+beautifulsoup4
+fpdf2>=2.8
+pypdf
+pydantic>=2
+pandas
